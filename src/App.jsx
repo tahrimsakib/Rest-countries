@@ -9,7 +9,7 @@ const Countriespromise = fetch(
 function App() {
   return (
     <>
-      <Suspense fallback={<p>Loading...</p>}>
+      <Suspense fallback={<h1>hara bhai...</h1>}>
         <Countries Countriespromise={Countriespromise}></Countries>
       </Suspense>
     </>
